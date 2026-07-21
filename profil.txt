@@ -1,3 +1,4 @@
 Nama: Abdul azim muhaimin
 Kelas: 2S KPD
 Program: Sistem Pengurusan Pangkalan Data dan Aplikasi Web
+Kemahiran: Git dan GitHub Asas
